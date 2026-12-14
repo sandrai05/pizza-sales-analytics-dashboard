@@ -1,4 +1,4 @@
-# 📊 Pizza Sales Analytics Dashboard (SQL + Excel)
+# 📊 Pizza Sales Analytics (SQL + Excel)
 
 An end-to-end analysis of pizza sales data using SQL Server and Excel to identify revenue drivers, customer ordering patterns, and product performance.
 
